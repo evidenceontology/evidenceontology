@@ -12249,8 +12249,7 @@ AnnotationAssertion(owl:deprecated obo:ECO_0005612 "true"^^xsd:boolean)
 
 # Class: obo:ECO_0005613 (inference by association of genotype from phenotype)
 
-AnnotationAssertion(obo:ECO_9000002 obo:ECO_0005613 "EXP")
-AnnotationAssertion(Annotation(oboInOwl:hasDbXref "ECO:SN") obo:IAO_0000115 obo:ECO_0005613 "A type of natural variation mutant evidence used in manual assertion where alleles are directly linked to phenotype and Mendelian diseases as a result of various experiments.")
+AnnotationAssertion(Annotation(oboInOwl:hasDbXref "ECO:SN") obo:IAO_0000115 obo:ECO_0005613 "A type of natural variation mutant evidence where alleles are directly linked to phenotype and Mendelian diseases as a result of various experiments.")
 AnnotationAssertion(oboInOwl:created_by obo:ECO_0005613 "snadendla")
 AnnotationAssertion(oboInOwl:creation_date obo:ECO_0005613 "2016-04-12T17:24:00Z")
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:ECO_0005613 "IAGP")
@@ -12259,7 +12258,7 @@ AnnotationAssertion(oboInOwl:hasOBONamespace obo:ECO_0005613 "eco")
 AnnotationAssertion(oboInOwl:id obo:ECO_0005613 "ECO:0005613")
 AnnotationAssertion(rdfs:comment obo:ECO_0005613 "Used for 1) polymorphism or segregation of genetic markers (SNPs, mutations, RFLPs, microsatellites); 2) polymorphism or segregation of physical markers (FISH, centromeric or heterochromatic regions, chromosomal banding patterns); 3) detection of polymorphisms in inbred stock.")
 AnnotationAssertion(rdfs:label obo:ECO_0005613 "inference by association of genotype from phenotype")
-SubClassOf(obo:ECO_0005613 obo:ECO_0001237)
+SubClassOf(obo:ECO_0005613 obo:ECO_0001103)
 
 # Class: obo:ECO_0005614 (two-dimensional polyacrylamide gel electrophoresis evidence used in manual assertion)
 
@@ -20097,6 +20096,8 @@ AnnotationAssertion(oboInOwl:hasOBONamespace obo:ECO_0007191 "eco")
 AnnotationAssertion(oboInOwl:id obo:ECO_0007191 "ECO:0007191")
 AnnotationAssertion(rdfs:label obo:ECO_0007191 "inference by association of genotype from phenotype used in manual assertion")
 EquivalentClasses(obo:ECO_0007191 ObjectIntersectionOf(obo:ECO_0005613 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000218)))
+SubClassOf(obo:ECO_0007191 obo:ECO_0005613)
+SubClassOf(obo:ECO_0007191 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000218))
 
 # Class: obo:ECO_0007192 (motility assay evidence used in manual assertion)
 
@@ -21169,7 +21170,6 @@ AnnotationAssertion(owl:deprecated obo:ECO_0007294 "true"^^xsd:boolean)
 
 # Class: obo:ECO_0007295 (inference by association of genotype from phenotype used in automatic assertion)
 
-AnnotationAssertion(obo:ECO_9000002 obo:ECO_0007295 "EXP")
 AnnotationAssertion(obo:ECO_9000002 obo:ECO_0007295 "IEA")
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "ECO:RCT") obo:IAO_0000115 obo:ECO_0007295 "A type of inference by association of genotype from phenotype that is used in an automatic assertion.")
 AnnotationAssertion(oboInOwl:created_by obo:ECO_0007295 "rctauber")
@@ -21178,6 +21178,8 @@ AnnotationAssertion(oboInOwl:hasOBONamespace obo:ECO_0007295 "eco")
 AnnotationAssertion(oboInOwl:id obo:ECO_0007295 "ECO:0007295")
 AnnotationAssertion(rdfs:label obo:ECO_0007295 "inference by association of genotype from phenotype used in automatic assertion")
 EquivalentClasses(obo:ECO_0007295 ObjectIntersectionOf(obo:ECO_0005613 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000203)))
+SubClassOf(obo:ECO_0007295 obo:ECO_0005613)
+SubClassOf(obo:ECO_0007295 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000203))
 
 # Class: obo:ECO_0007296 (motility assay evidence used in automatic assertion)
 
@@ -22782,6 +22784,8 @@ AnnotationAssertion(oboInOwl:hasOBONamespace obo:ECO_0007440 "eco")
 AnnotationAssertion(oboInOwl:id obo:ECO_0007440 "ECO:0007440")
 AnnotationAssertion(rdfs:label obo:ECO_0007440 "natural variation mutant evidence used in automatic assertion")
 EquivalentClasses(obo:ECO_0007440 ObjectIntersectionOf(obo:ECO_0001103 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000203)))
+SubClassOf(obo:ECO_0007440 obo:ECO_0001103)
+SubClassOf(obo:ECO_0007440 ObjectSomeValuesFrom(obo:ECO_9000000 obo:ECO_0000203))
 
 # Class: obo:ECO_0007441 (nuclear magnetic resonance evidence used in automatic assertion)
 
@@ -27295,7 +27299,7 @@ SubClassOf(obo:ECO_0008001 obo:ECO_0008013)
 
 # Class: obo:ECO_0008002 (rule-based machine learning method evidence)
 
-AnnotationAssertion(Annotation(oboInOwl:hasDbXref "url:https://borgelt.net/apriori.html") Annotation(oboInOwl:hasDbXref "url:https://www.uniprot.org/help/arba") Annotation(oboInOwl:hasDbXref "UniProt:VishalJoshi") obo:IAO_0000115 obo:ECO_0008002 "A type of machine learning method evidence which uses a combination of data attributes to derive knowledge used to create a set of rules. These rules collectively represent the prediction model and are in the form of \"IF:THEN\" statements. The knowledge applied can be traced back to the rules and the original data.")
+AnnotationAssertion(Annotation(oboInOwl:hasDbXref "UniProt:VishalJoshi") Annotation(oboInOwl:hasDbXref "url:https://borgelt.net/apriori.html") Annotation(oboInOwl:hasDbXref "url:https://www.uniprot.org/help/arba") obo:IAO_0000115 obo:ECO_0008002 "A type of machine learning method evidence which uses a combination of data attributes to derive knowledge used to create a set of rules. These rules collectively represent the prediction model and are in the form of \"IF:THEN\" statements. The knowledge applied can be traced back to the rules and the original data.")
 AnnotationAssertion(obo:IAO_0000234 obo:ECO_0008002 "UniProt:AlexIgnatchenk")
 AnnotationAssertion(obo:IAO_0000234 obo:ECO_0008002 "UniProt:ElenaSperetta")
 AnnotationAssertion(obo:IAO_0000234 obo:ECO_0008002 "UniProt:PedroRaposo")
