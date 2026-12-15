@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: eco/releases/2026-07-10/eco-basic.owl
-date: 10:07:2026 16:47
+data-version: eco/releases/2026-12-15/eco-basic.owl
+date: 15:12:2026 12:31
 subsetdef: go_groupings "Grouping classes used by GO"
 subsetdef: valid_with_biological_process "GO biological process terms should be used in the GO with/from field"
 subsetdef: valid_with_cellular_component "GO cellular component terms should be used in the GO with/from field"
@@ -7902,12 +7902,11 @@ creation_date: 2016-04-12T17:09:43Z
 [Term]
 id: ECO:0005613
 name: inference by association of genotype from phenotype
-def: "A type of natural variation mutant evidence used in manual assertion where alleles are directly linked to phenotype and Mendelian diseases as a result of various experiments." [ECO:SN]
+def: "A type of natural variation mutant evidence where alleles are directly linked to phenotype and Mendelian diseases as a result of various experiments." [ECO:SN]
 comment: Used for 1) polymorphism or segregation of genetic markers (SNPs, mutations, RFLPs, microsatellites); 2) polymorphism or segregation of physical markers (FISH, centromeric or heterochromatic regions, chromosomal banding patterns); 3) detection of polymorphisms in inbred stock.
 synonym: "IAGP" EXACT []
 synonym: "inferred by association of genotype from phenotype" EXACT []
-is_a: ECO:0001237 ! natural variation mutant evidence used in manual assertion
-property_value: ECO:9000002 "EXP" xsd:string
+is_a: ECO:0001103 ! natural variation mutant evidence
 created_by: snadendla
 creation_date: 2016-04-12T17:24:00Z
 
@@ -14333,6 +14332,7 @@ id: ECO:0007191
 name: inference by association of genotype from phenotype used in manual assertion
 def: "A type of inference by association of genotype from phenotype that is used in a manual assertion." [ECO:RCT]
 is_a: ECO:0001237 ! natural variation mutant evidence used in manual assertion
+is_a: ECO:0005613 ! inference by association of genotype from phenotype
 property_value: ECO:9000002 "EXP" xsd:string
 created_by: rctauber
 creation_date: 2018-05-14T09:47:55Z
@@ -15313,9 +15313,7 @@ id: ECO:0007295
 name: inference by association of genotype from phenotype used in automatic assertion
 def: "A type of inference by association of genotype from phenotype that is used in an automatic assertion." [ECO:RCT]
 is_a: ECO:0005613 ! inference by association of genotype from phenotype
-is_a: ECO:0007191 ! inference by association of genotype from phenotype used in manual assertion
 is_a: ECO:0007440 ! natural variation mutant evidence used in automatic assertion
-property_value: ECO:9000002 "EXP" xsd:string
 property_value: ECO:9000002 "IEA" xsd:string
 created_by: rctauber
 creation_date: 2018-05-14T09:47:55Z
